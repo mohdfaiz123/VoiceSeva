@@ -1,0 +1,11 @@
+services:
+  voiceseva:
+    build: .
+    ports:
+      - "3000:8000"
+    volumes:
+      - voiceseva_data:/data
+    restart: unless-stopped
+
+volumes:
+  voiceseva_data:
